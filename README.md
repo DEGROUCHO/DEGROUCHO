@@ -8,4 +8,4 @@
 
 Tested on POCO X7 Pro (Dimensity 8400, Mali-G720); players run it on POCO X8 Pro too. **[Download the APK](https://github.com/DEGROUCHO/xendroid-mali/releases/latest)**
 
-💚 Free and open source. If it made your phone a 360, you can **[support the project](https://donate.stripe.com/28E9AT2BreSAeFx8rn5kk00)**. Thank you!
+💚 Free and open source. If it made your phone a 360, you can **[support the project](https://donate.stripe.com/fZucN52Br25Oaph0YV5kk01)**. Thank you!
