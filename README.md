@@ -4,9 +4,9 @@
 
 **[XenDroid Ultimate Mali](https://github.com/DEGROUCHO/xendroid-mali)** is a Xenia/XenDroid fork tuned for Arm Mali GPUs and MediaTek Dimensity chips: 47 games in the compatibility list, 31 of them playable.
 
-| Black Ops 2 | Dante's Inferno | Black Ops | Modern Warfare 2 | GTA IV | Assassin's Creed Rogue | Halo: Reach |
+| Black Ops 2 | Dante's Inferno | Black Ops | NFS: Most Wanted | GTA IV | Assassin's Creed Rogue | Halo: Reach |
 |---|---|---|---|---|---|---|
-| 60 fps | 60 fps | 44–60 fps | 44–57 fps | 33–42 fps | 31–40 fps | 30 fps locked |
+| 60 fps | 60 fps | 44–60 fps | 44–51 fps | 33–42 fps | 31–40 fps | 30 fps locked |
 
 Measured on a POCO X7 Pro (Dimensity 8400, Mali-G720). **[Download the APK](https://github.com/DEGROUCHO/xendroid-mali/releases/latest)**
 
