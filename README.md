@@ -1,11 +1,13 @@
-### Xbox 360 on Android, on Mali.
+<p align="center"><a href="https://github.com/DEGROUCHO/xendroid-mali"><img src="https://raw.githubusercontent.com/DEGROUCHO/xendroid-mali/main/docs/media/new-year-1.0.5.png" alt="XenDroid Ultimate Mali 1.0.5, New Year Edition"></a></p>
 
-**[XenDroid Ultimate Mali](https://github.com/DEGROUCHO/xendroid-mali)**: a Xenia/XenDroid fork tuned for Arm Mali GPUs and MediaTek Dimensity chips.
+### The best way to play Xbox 360 games on a Mali phone.
 
-| Modern Warfare 2 | Black Ops | GTA IV | Halo: Reach | Dante's Inferno |
-|---|---|---|---|---|
-| 44–57 fps | 42–60 fps | 33–42 fps | 30 fps locked | 60 fps |
+**[XenDroid Ultimate Mali](https://github.com/DEGROUCHO/xendroid-mali)** is a Xenia/XenDroid fork tuned for Arm Mali GPUs and MediaTek Dimensity chips: 47 games in the compatibility list, 31 of them playable.
 
-Tested on POCO X7 Pro (Dimensity 8400, Mali-G720); players run it on POCO X8 Pro too. **[Download the APK](https://github.com/DEGROUCHO/xendroid-mali/releases/latest)**
+| Black Ops 2 | Dante's Inferno | Black Ops | Modern Warfare 2 | GTA IV | Assassin's Creed Rogue | Halo: Reach |
+|---|---|---|---|---|---|---|
+| 60 fps | 60 fps | 44–60 fps | 44–57 fps | 33–42 fps | 31–40 fps | 30 fps locked |
 
-💚 Free and open source. If it made your phone a 360, you can **[support the project](https://donate.stripe.com/fZucN52Br25Oaph0YV5kk01)**. Thank you!
+Measured on a POCO X7 Pro (Dimensity 8400, Mali-G720). **[Download the APK](https://github.com/DEGROUCHO/xendroid-mali/releases/latest)**
+
+💖 Free and open source. If it made your phone a 360, you can **[support the project on Ko-fi](https://ko-fi.com/degroucho)**. Thank you!
