@@ -2,7 +2,7 @@
 
 ## 👑 The king of Xbox 360 emulation on Mali.
 
-**[XenDroid Ultimate Mali](https://github.com/DEGROUCHO/xendroid-mali)** is the best Xbox 360 experience you can have on a Mali or MediaTek phone: **31 playable games**, up to **60 fps**, at full image quality.
+**[XenDroid Ultimate Mali](https://github.com/DEGROUCHO/xendroid-mali)** is the best Xbox 360 experience you can have on a Mali or MediaTek phone: **60+ games** already running, up to **60 fps**, at full image quality.
 
 | Black Ops 2 | Dante's Inferno | Black Ops | Modern Warfare 2 | NFS: Most Wanted | GTA IV | Assassin's Creed Rogue | Halo: Reach |
 |---|---|---|---|---|---|---|---|
